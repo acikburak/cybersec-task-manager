@@ -37,7 +37,7 @@ api_router = APIRouter(prefix="/api")
 
 # Pydantic Models
 class UserBase(BaseModel):
-    email: EmailStr
+    email: str  # Changed from EmailStr to str to allow .local domains
     full_name: str
     role: str = "user"  # "admin" or "user"
 

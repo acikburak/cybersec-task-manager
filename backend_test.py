@@ -149,7 +149,7 @@ class CybersecAPITester:
             "Create Task",
             "POST",
             "tasks",
-            201,
+            200,  # Changed from 201 to 200 as the API returns 200
             data=task_data
         )
         

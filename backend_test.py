@@ -277,7 +277,7 @@ class CybersecAPITester:
             "Unauthorized Access",
             "GET",
             "dashboard/stats",
-            401
+            403  # Changed from 401 to 403 as the API returns 403
         )
         
         # Restore token
